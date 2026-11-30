@@ -50,16 +50,16 @@
     "url": "https://visanalytics.cns.iu.edu",
     "icon": "https://icons.duckduckgo.com/ip3/visanalytics.cns.iu.edu.ico",
     "slug": "visanalytics-cns-iu-edu",
-    "status": "down",
-    "uptime": "99.47%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "status": "up",
+    "uptime": "99.46%",
+    "uptimeDay": "99.47%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.75%",
-    "time": 375,
-    "timeDay": 458,
-    "timeWeek": 346,
-    "timeMonth": 318,
+    "time": 376,
+    "timeDay": 465,
+    "timeWeek": 362,
+    "timeMonth": 322,
     "timeYear": 386,
     "dailyMinutesDown": {
       "2025-12-04": 857,
@@ -68,7 +68,7 @@
       "2026-03-26": 26,
       "2026-10-02": 35,
       "2026-10-22": 10,
-      "2026-11-30": 0
+      "2026-11-30": 8
     }
   },
   {
