@@ -16,6 +16,7 @@ sites:
   - name: visanalytics.cns.iu.edu
     url: https://visanalytics.cns.iu.edu
     assignees: *default-assignees
+    maxRetries: 6 # tolerate ~10 min of connect timeouts before marking down (default 3 ≈ 5 min)
   - name: WPP Portal
     url: https://www.wholepersonphysiome.org
     assignees: *default-assignees
