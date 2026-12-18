@@ -10,10 +10,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 346,
-    "timeDay": 113,
-    "timeWeek": 222,
-    "timeMonth": 241,
+    "time": 345,
+    "timeDay": 129,
+    "timeWeek": 223,
+    "timeMonth": 242,
     "timeYear": 294,
     "dailyMinutesDown": {
       "2026-02-03": 30,
@@ -33,9 +33,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 317,
-    "timeDay": 138,
-    "timeWeek": 220,
-    "timeMonth": 248,
+    "timeDay": 225,
+    "timeWeek": 230,
+    "timeMonth": 247,
     "timeYear": 297,
     "dailyMinutesDown": {
       "2026-02-03": 30,
@@ -48,16 +48,16 @@
     "url": "https://visanalytics.cns.iu.edu",
     "icon": "https://icons.duckduckgo.com/ip3/visanalytics.cns.iu.edu.ico",
     "slug": "visanalytics-cns-iu-edu",
-    "status": "up",
+    "status": "down",
     "uptime": "99.48%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.98%",
     "time": 365,
-    "timeDay": 334,
-    "timeWeek": 264,
-    "timeMonth": 287,
+    "timeDay": 348,
+    "timeWeek": 265,
+    "timeMonth": 286,
     "timeYear": 371,
     "dailyMinutesDown": {
       "2026-02-03": 29,
@@ -65,7 +65,7 @@
       "2026-10-02": 35,
       "2026-10-22": 10,
       "2026-12-03": 16,
-      "2026-12-17": 1
+      "2026-12-18": 0
     }
   },
   {
@@ -79,11 +79,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 408,
-    "timeDay": 278,
-    "timeWeek": 312,
-    "timeMonth": 302,
-    "timeYear": 408,
+    "time": 406,
+    "timeDay": 264,
+    "timeWeek": 324,
+    "timeMonth": 301,
+    "timeYear": 406,
     "dailyMinutesDown": {}
   },
   {
@@ -98,10 +98,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 343,
-    "timeDay": 174,
-    "timeWeek": 136,
-    "timeMonth": 162,
-    "timeYear": 326,
+    "timeDay": 189,
+    "timeWeek": 150,
+    "timeMonth": 160,
+    "timeYear": 325,
     "dailyMinutesDown": {
       "2026-10-22": 30
     }
@@ -117,10 +117,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 387,
-    "timeDay": 256,
-    "timeWeek": 271,
-    "timeMonth": 283,
+    "time": 386,
+    "timeDay": 318,
+    "timeWeek": 274,
+    "timeMonth": 286,
     "timeYear": 388,
     "dailyMinutesDown": {
       "2026-10-22": 29
@@ -138,9 +138,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 188,
-    "timeDay": 186,
-    "timeWeek": 215,
-    "timeMonth": 219,
+    "timeDay": 145,
+    "timeWeek": 212,
+    "timeMonth": 218,
     "timeYear": 195,
     "dailyMinutesDown": {
       "2026-10-22": 29
