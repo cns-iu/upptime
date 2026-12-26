@@ -4,22 +4,22 @@
     "url": "https://cns.iu.edu",
     "icon": "https://icons.duckduckgo.com/ip3/cns.iu.edu.ico",
     "slug": "cns-website",
-    "status": "down",
+    "status": "up",
     "uptime": "99.97%",
-    "uptimeDay": "99.65%",
-    "uptimeWeek": "99.95%",
+    "uptimeDay": "99.61%",
+    "uptimeWeek": "99.94%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "99.98%",
-    "time": 355,
-    "timeDay": 249,
-    "timeWeek": 544,
-    "timeMonth": 418,
+    "time": 354,
+    "timeDay": 236,
+    "timeWeek": 533,
+    "timeMonth": 414,
     "timeYear": 310,
     "dailyMinutesDown": {
       "2026-02-03": 30,
       "2026-03-26": 27,
       "2026-10-21": 28,
-      "2026-12-26": 5
+      "2026-12-26": 6
     }
   },
   {
@@ -27,22 +27,22 @@
     "url": "https://scimaps.org",
     "icon": "https://icons.duckduckgo.com/ip3/scimaps.org.ico",
     "slug": "scimaps-org",
-    "status": "down",
+    "status": "up",
     "uptime": "99.98%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 322,
-    "timeDay": 241,
-    "timeWeek": 257,
-    "timeMonth": 250,
+    "time": 321,
+    "timeDay": 231,
+    "timeWeek": 255,
+    "timeMonth": 249,
     "timeYear": 292,
     "dailyMinutesDown": {
       "2026-02-03": 30,
       "2026-03-26": 26,
       "2026-10-21": 28,
-      "2026-12-26": 0
+      "2026-12-26": 1
     }
   },
   {
