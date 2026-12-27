@@ -6,20 +6,19 @@
     "slug": "cns-website",
     "status": "up",
     "uptime": "99.97%",
-    "uptimeDay": "99.61%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 354,
-    "timeDay": 219,
-    "timeWeek": 522,
-    "timeMonth": 409,
-    "timeYear": 309,
+    "timeDay": 247,
+    "timeWeek": 523,
+    "timeMonth": 412,
+    "timeYear": 310,
     "dailyMinutesDown": {
       "2026-02-03": 30,
       "2026-03-26": 27,
-      "2026-10-21": 28,
-      "2026-12-26": 6
+      "2026-10-21": 28
     }
   },
   {
@@ -29,20 +28,19 @@
     "slug": "scimaps-org",
     "status": "up",
     "uptime": "99.98%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 321,
-    "timeDay": 222,
+    "timeDay": 225,
     "timeWeek": 252,
-    "timeMonth": 247,
+    "timeMonth": 245,
     "timeYear": 291,
     "dailyMinutesDown": {
       "2026-02-03": 30,
       "2026-03-26": 26,
-      "2026-10-21": 28,
-      "2026-12-26": 1
+      "2026-10-21": 28
     }
   },
   {
@@ -56,11 +54,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 401,
-    "timeDay": 251,
-    "timeWeek": 301,
-    "timeMonth": 318,
-    "timeYear": 401,
+    "time": 400,
+    "timeDay": 285,
+    "timeWeek": 303,
+    "timeMonth": 315,
+    "timeYear": 400,
     "dailyMinutesDown": {}
   },
   {
@@ -74,10 +72,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 336,
-    "timeDay": 171,
-    "timeWeek": 192,
-    "timeMonth": 166,
+    "time": 335,
+    "timeDay": 266,
+    "timeWeek": 201,
+    "timeMonth": 167,
     "timeYear": 320,
     "dailyMinutesDown": {
       "2026-10-22": 30
@@ -94,11 +92,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 382,
-    "timeDay": 235,
+    "time": 381,
+    "timeDay": 236,
     "timeWeek": 253,
-    "timeMonth": 281,
-    "timeYear": 387,
+    "timeMonth": 279,
+    "timeYear": 386,
     "dailyMinutesDown": {
       "2026-10-22": 29
     }
@@ -115,10 +113,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 190,
-    "timeDay": 187,
-    "timeWeek": 219,
-    "timeMonth": 226,
-    "timeYear": 197,
+    "timeDay": 178,
+    "timeWeek": 220,
+    "timeMonth": 228,
+    "timeYear": 198,
     "dailyMinutesDown": {
       "2026-10-22": 29
     }
