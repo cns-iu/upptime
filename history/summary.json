@@ -4,11 +4,11 @@
     "url": "https://cns.iu.edu",
     "icon": "https://icons.duckduckgo.com/ip3/cns.iu.edu.ico",
     "slug": "cns-website",
-    "status": "up",
+    "status": "down",
     "uptime": "99.97%",
-    "uptimeDay": "98.92%",
-    "uptimeWeek": "99.85%",
-    "uptimeMonth": "99.96%",
+    "uptimeDay": "98.57%",
+    "uptimeWeek": "99.80%",
+    "uptimeMonth": "99.95%",
     "uptimeYear": "99.98%",
     "time": 354,
     "timeDay": 247,
@@ -19,7 +19,8 @@
       "2026-02-03": 30,
       "2026-03-26": 27,
       "2026-10-21": 28,
-      "2026-12-27": 16
+      "2026-12-27": 16,
+      "2026-12-28": 5
     }
   },
   {
@@ -27,9 +28,9 @@
     "url": "https://scimaps.org",
     "icon": "https://icons.duckduckgo.com/ip3/scimaps.org.ico",
     "slug": "scimaps-org",
-    "status": "up",
+    "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
@@ -41,7 +42,8 @@
     "dailyMinutesDown": {
       "2026-02-03": 30,
       "2026-03-26": 26,
-      "2026-10-21": 28
+      "2026-10-21": 28,
+      "2026-12-28": 0
     }
   },
   {
