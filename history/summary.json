@@ -4,11 +4,11 @@
     "url": "https://cns.iu.edu",
     "icon": "https://icons.duckduckgo.com/ip3/cns.iu.edu.ico",
     "slug": "cns-website",
-    "status": "up",
+    "status": "down",
     "uptime": "99.97%",
-    "uptimeDay": "99.61%",
-    "uptimeWeek": "99.79%",
-    "uptimeMonth": "99.95%",
+    "uptimeDay": "99.76%",
+    "uptimeWeek": "99.81%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "99.98%",
     "time": 356,
     "timeDay": 332,
@@ -20,7 +20,7 @@
       "2026-03-26": 27,
       "2026-10-21": 28,
       "2026-12-27": 16,
-      "2026-12-29": 6
+      "2026-12-29": 3
     }
   },
   {
@@ -30,8 +30,8 @@
     "slug": "scimaps-org",
     "status": "up",
     "uptime": "99.98%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 311,
@@ -42,8 +42,7 @@
     "dailyMinutesDown": {
       "2026-02-03": 30,
       "2026-03-26": 26,
-      "2026-10-21": 28,
-      "2026-12-29": 1
+      "2026-10-21": 28
     }
   },
   {
